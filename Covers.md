@@ -7,7 +7,7 @@ Definitions:
 The kill is defined a ```Cover``` if either of the following statements is true
 - ```Victim``` was within 512 uu of ```FC```
 - ```Killer``` was within 512 uu of ```FC```
-- ```Victim``` was within 1536 uu of ```FC``` can could see them
+- ```Victim``` was within 1536 uu of ```FC``` and could see them
 - ```Victim``` was within 1024 uu of ```FC``` and ```Killer``` could see ```FC```
 - ```Victim``` was within 768 uu of ```FC``` and ```Killer``` could see ```FC``` if they turned (had line-of-sight)
 
