@@ -13,6 +13,6 @@ The kill is defined a ```Cover``` if either of the following statements is true
 
 In the code it is implemented [here](https://github.com/ravimohan1991/Equalizer/blob/feb4a965e267a7f0e1b5d356585fbc74ed6dc82b/Classes/Equalizer.uc#L370-L396).
 
-Note that there is different metric system for UT2k4 according to which, I think, 1 uu(UT) = 1.125 uu(UT2k4).
+Note that there is different metric system for UT2k4 according to which, I think, 1 uu(UT99) = 1.125 uu(UT2k4).
 
 
